@@ -1,7 +1,7 @@
 > [!WARNING]
 > ### 🛑 Discontinuation Notice for TalkVXR
-> Effective January 1, 2026, at 00:00 UTC, TalkVXR and its associated API services will be permanently discontinued due to low user adoption. At that time, all chat history, training data, and system logs will be permanently deleted.
-> Additionally, this repository will be archived on January 2, 2026, at 00:00 UTC.
+> Effective January 1, 2027, at 00:00 UTC, TalkVXR and its associated API services will be permanently discontinued due to low user adoption. At that time, all chat history, training data, and system logs will be permanently deleted.
+> Additionally, this repository will be archived on January 2, 2027, at 00:00 UTC.
 > If you have any questions or concerns, please reach out by opening an issue in this repository.
 > Best regards,
 > Ambient Technologies (techambient). 
