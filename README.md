@@ -11,11 +11,11 @@
 
 <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="180" alt="TalkVXR">
 
-# TalkVXR (formerly OpenHelper AI)
+# TalkVXR v1.0 4B GGUF
 
-### Open source AI chatbot powered by TalkVXR v1 Flash
+### Open source LLM built by Ambient Technologies - techambient
 
-Modern, beautiful and free unlimited latest model usage AI assistant for Windows devices, Android phones, tablets and foldables.
+Business-grade research, coding and deep analyzing open source model. 
 
 [![License](https://img.shields.io/github/license/techambient/TalkVXR?style=for-the-badge)](LICENSE)
 [![Platform](https://img.shields.io/badge/Android-10%2B-34A853?style=for-the-badge)]()
@@ -27,27 +27,26 @@ Modern, beautiful and free unlimited latest model usage AI assistant for Windows
 
 # 📖 About
 
-TalkVXR is a modern open source AI chatbot designed for Android and Windows.
+TalkVXR is a fast, friendly conversational AI assistant fine-tuned for clarity, coding, and general reasoning. 
 
-Powered by **TalkVXR v1 Flash**, it provides a fast, beautiful and intuitive AI experience through a clean Material 3 Expressive interface.
-
-Whether you're asking questions, writing documents, generating ideas or solving problems, Ambient TalkVXR delivers an elegant AI experience designed specifically for Android and Windows. 
+Whether you're asking questions, doing research, writing documents, coding, generating ideas or solving problems, TalkVXR delivers the best AI experience designed specifically to fasten your workflow. 
 
 ---
 
-# ✨ Features
+# ✨ Model Capabilities
 
-- 🤖 TalkVXR v1 Flash
-- 💬 Modern AI Chatbot
-- 🎨 Google Material 3 Expressive UI
-- 📱 Optimised for phones
-- 📟 Optimised for tablets & Windows
-- 📖 Chat history
-- 🌙 Dark Theme
+- 🔍 Research: In-depth, structured research
+- 📄 Article Writing: Professional editorial and long-form content
+- 💬 Speech & Script Writing: Persuasive speeches and structured scripts
+- 📱 Optimized for phones & tablets
+- 📟 Optimized for Windows, Linux & Mac. 
+- 🧑‍💻 Coding: Software development, debugging, and technical implementation
+- 🧠 Advanced Reasoning: Step-by-step analysis prior to response generation
 - ☀️ Light Theme
-- 🎨 Material You Dynamic Color
+- 📂 Visual & File Analysis: Multimodal interpretation of images and documents
 - ⚡ Fast and responsive
 - 🚫 Zero Ads
+- ♾️ Unlimited Free Usage
 - ❤️ Open Source
 
 ---
@@ -70,10 +69,11 @@ Whether you're asking questions, writing documents, generating ideas or solving 
 
 # 📋 Requirements
 
-- Android 10+ / Windows 10+
+- Android 10+ / Windows 10+ / Linux / iOS 16+ / iPadOS 16+ / macOS 12+ / visionOS 1.0+
+- Required to works with LM Studio / PocketPal AI
 - ARM64 / x64 device
-- Internet connection
-- Minimum 4 GB RAM recommended
+- Internet connection is required for model downloads
+- Minimum 12 GB RAM is required, 16 GB RAM is recommended
 
 ---
 
@@ -115,9 +115,9 @@ Open the project using Android Studio / Electron (Windows version) and press **R
 
 ---
 
-# 🧠 TalkVXR v1 Flash (Developed on October 10, 2026)
+# 🧠 TalkVXR v1 4B GGUF (Developed on December 5, 2026)
 
-TalkVXR v1 Flash is the intelligence engine behind TalkVXR.
+TalkVXR v1 4B GGUF is the intelligence engine behind TalkVXR.
 
 Features include:
 
