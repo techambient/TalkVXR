@@ -2,7 +2,7 @@
 > ### 🛑 Discontinuation Notice for TalkVXR Website only, Not TalkVXR Model
 > Effective January 1, 2027, at 00:00 UTC, TalkVXR website and its associated API services will be permanently discontinued due to low user adoption. At that time, all chat history, training data, and system logs will be permanently deleted.
 > Additionally, TalkVXR will tranform into fully open source LLM model, available at Hugging Face. 
-> If you have any questions or concerns, please reach out by opening an issue in this repository.
+> If you have any questions or concerns, please reach out us by emailing to support@techambient.xyz
 > Best regards,
 > Ambient Technologies (techambient). 
 
